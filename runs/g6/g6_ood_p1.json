@@ -1,0 +1,13 @@
+{
+  "setting": "P1 Landau, OOD kld in [0.1,0.25) U (0.8,1.0]",
+  "t_train_s": 14.318903499981388,
+  "err_p95_in": 0.0005024307664225602,
+  "err_p95_ood": 0.6765318370256016,
+  "err_p50_ood": 0.17877603499293804,
+  "n_ood": 80,
+  "n_bad_10x": 76,
+  "n_flagged_ood": 80,
+  "detector_threshold": 1.2359067869030514e-06,
+  "fpr_in": 0.05,
+  "recall_ood": 1.0
+}

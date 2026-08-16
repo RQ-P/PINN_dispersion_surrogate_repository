@@ -1,0 +1,32 @@
+{
+  "p1": {
+    "solver_chain": "asymptotic guess + damped complex Newton",
+    "n_solve": 2000,
+    "t_solve_total_s": 0.9265419999137521,
+    "t_solve_per_point_s": 0.00046327099995687604,
+    "train_mode": "curriculum",
+    "t_train_s": 16.816945999860764,
+    "n_infer": 1000000,
+    "t_infer_total_s": 0.6731347998138517,
+    "t_infer_per_point_s": 6.731347998138517e-07,
+    "ratio": 688.2291631408578,
+    "n_breakeven": 36353.27195933133,
+    "scan_1e6_solver_s": 463.27099995687604,
+    "scan_1e6_pinn_amortized_s": 17.490080799674615
+  },
+  "p3": {
+    "solver_chain": "real-axis Brentq + complex Newton, 3 branches",
+    "n_solve": 200,
+    "t_solve_total_s": 1.8373696999624372,
+    "t_solve_per_point_s": 0.009186848499812186,
+    "train_mode": "physics_anchor (frozen recipe, lgamma=1)",
+    "t_train_s": 26.338156000012532,
+    "n_infer": 1000000,
+    "t_infer_total_s": 1.8440625998191535,
+    "t_infer_per_point_s": 1.8440625998191535e-06,
+    "ratio": 4981.852839872755,
+    "n_breakeven": 2867.5169598509324,
+    "scan_1e6_solver_s": 9186.848499812186,
+    "scan_1e6_pinn_amortized_s": 28.182218599831685
+  }
+}

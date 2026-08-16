@@ -1,0 +1,402 @@
+[physics] ep     0 loss 5.277e+00 |D|^2-scale p50 6.61e-01 err wr p95 5.58e-01 err g abs p95 6.57e-01
+[physics] ep   800 loss 7.622e-04 |D|^2-scale p50 3.58e-04 err wr p95 2.06e-02 err g abs p95 3.82e-02
+[physics] ep  1600 loss 2.581e-04 |D|^2-scale p50 8.24e-05 err wr p95 1.15e-02 err g abs p95 2.34e-02
+[physics] ep  2400 loss 1.702e-04 |D|^2-scale p50 4.78e-05 err wr p95 1.26e-02 err g abs p95 1.89e-02
+[physics] ep  3200 loss 1.211e-04 |D|^2-scale p50 3.26e-05 err wr p95 1.18e-02 err g abs p95 1.65e-02
+[physics] ep  4000 loss 8.751e-05 |D|^2-scale p50 2.30e-05 err wr p95 1.05e-02 err g abs p95 1.47e-02
+[physics] ep  4800 loss 6.464e-05 |D|^2-scale p50 1.62e-05 err wr p95 9.09e-03 err g abs p95 1.33e-02
+[physics] ep  5600 loss 4.964e-05 |D|^2-scale p50 1.12e-05 err wr p95 8.19e-03 err g abs p95 1.21e-02
+[physics] ep  6400 loss 4.078e-05 |D|^2-scale p50 8.58e-06 err wr p95 7.65e-03 err g abs p95 1.14e-02
+[physics] ep  7200 loss 3.673e-05 |D|^2-scale p50 7.31e-06 err wr p95 7.24e-03 err g abs p95 1.10e-02
+[physics] ep  7999 loss 3.598e-05 |D|^2-scale p50 7.14e-06 err wr p95 7.17e-03 err g abs p95 1.09e-02
+[physics] LBFGS polish done
+
+[physics] DONE in 18.6s; final err wr p95 7.17e-03, err g abs p95 1.09e-02, polish shift p95 1.11e-03, polish converged 100/100
+[physics] ep     0 loss 3.307e+00 |D|^2-scale p50 8.78e-01 err wr p95 4.42e-01 err g abs p95 7.47e-01
+[physics] ep   800 loss 8.492e-03 |D|^2-scale p50 3.17e-03 err wr p95 1.02e-01 err g abs p95 1.57e+00
+[physics] ep  1600 loss 4.460e-03 |D|^2-scale p50 1.72e-03 err wr p95 1.19e-01 err g abs p95 2.91e+00
+[physics] ep  2400 loss 2.622e-03 |D|^2-scale p50 7.78e-04 err wr p95 1.40e-01 err g abs p95 4.18e+00
+[physics] ep  3200 loss 1.639e-03 |D|^2-scale p50 4.32e-04 err wr p95 1.43e-01 err g abs p95 5.26e+00
+[physics] ep  4000 loss 1.069e-03 |D|^2-scale p50 2.96e-04 err wr p95 1.34e-01 err g abs p95 6.09e+00
+[physics] ep  4800 loss 7.754e-04 |D|^2-scale p50 2.28e-04 err wr p95 1.21e-01 err g abs p95 6.73e+00
+[physics] ep  5600 loss 6.089e-04 |D|^2-scale p50 1.91e-04 err wr p95 1.19e-01 err g abs p95 7.23e+00
+[physics] ep  6400 loss 5.199e-04 |D|^2-scale p50 1.74e-04 err wr p95 1.15e-01 err g abs p95 7.56e+00
+[physics] ep  7200 loss 4.786e-04 |D|^2-scale p50 1.58e-04 err wr p95 1.13e-01 err g abs p95 7.72e+00
+[physics] ep  7999 loss nan |D|^2-scale p50 nan err wr p95 nan err g abs p95 nan
+[physics] LBFGS polish done
+
+[physics] DONE in 16.7s; final err wr p95 nan, err g abs p95 nan, polish shift p95 nan, polish converged 0/100
+[physics] ep     0 loss 2.127e+00 |D|^2-scale p50 3.16e-01 err wr p95 5.02e-01 err g abs p95 7.21e-01
+[physics] ep   800 loss 4.562e-03 |D|^2-scale p50 2.10e-03 err wr p95 1.20e-01 err g abs p95 3.05e+00
+[physics] ep  1600 loss 2.204e-03 |D|^2-scale p50 8.98e-04 err wr p95 1.61e-01 err g abs p95 5.06e+00
+[physics] ep  2400 loss 1.213e-03 |D|^2-scale p50 5.01e-04 err wr p95 2.75e-01 err g abs p95 6.38e+00
+[physics] ep  3200 loss 8.013e-04 |D|^2-scale p50 3.55e-04 err wr p95 4.05e-01 err g abs p95 7.39e+00
+[physics] ep  4000 loss nan |D|^2-scale p50 nan err wr p95 nan err g abs p95 nan
+[physics] ep  4800 loss nan |D|^2-scale p50 nan err wr p95 nan err g abs p95 nan
+[physics] ep  5600 loss nan |D|^2-scale p50 nan err wr p95 nan err g abs p95 nan
+[physics] ep  6400 loss nan |D|^2-scale p50 nan err wr p95 nan err g abs p95 nan
+[physics] ep  7200 loss nan |D|^2-scale p50 nan err wr p95 nan err g abs p95 nan
+[physics] ep  7999 loss nan |D|^2-scale p50 nan err wr p95 nan err g abs p95 nan
+[physics] LBFGS polish done
+
+[physics] DONE in 16.9s; final err wr p95 nan, err g abs p95 nan, polish shift p95 nan, polish converged 0/100
+[curriculum] ep     0 loss 3.717e+00 |D|^2-scale p50 8.77e-01 err wr p95 4.42e-01 err g abs p95 7.47e-01
+[curriculum] ep   800 loss 1.304e-02 |D|^2-scale p50 3.04e-04 err wr p95 7.38e-02 err g abs p95 1.62e-01
+[curriculum] ep  1600 loss 3.992e-03 |D|^2-scale p50 8.87e-05 err wr p95 4.41e-02 err g abs p95 3.19e-02
+[curriculum] ep  2400 loss 2.363e-03 |D|^2-scale p50 2.57e-05 err wr p95 2.41e-02 err g abs p95 1.63e-02
+[curriculum] ep  3200 loss 1.314e-03 |D|^2-scale p50 1.34e-05 err wr p95 1.51e-02 err g abs p95 1.27e-02
+[curriculum] ep  4000 loss 2.436e-04 |D|^2-scale p50 1.27e-05 err wr p95 8.53e-03 err g abs p95 1.31e-02
+[curriculum] ep  4800 loss 1.294e-04 |D|^2-scale p50 8.95e-06 err wr p95 4.47e-03 err g abs p95 1.43e-02
+[curriculum] ep  5600 loss 1.051e-04 |D|^2-scale p50 7.02e-06 err wr p95 4.41e-03 err g abs p95 1.47e-02
+[curriculum] ep  6400 loss 9.543e-05 |D|^2-scale p50 6.14e-06 err wr p95 4.31e-03 err g abs p95 1.47e-02
+[curriculum] ep  7200 loss 9.160e-05 |D|^2-scale p50 6.17e-06 err wr p95 4.04e-03 err g abs p95 1.47e-02
+[curriculum] ep  7999 loss 9.091e-05 |D|^2-scale p50 6.08e-06 err wr p95 3.98e-03 err g abs p95 1.47e-02
+[curriculum] LBFGS polish done
+
+[curriculum] DONE in 18.4s; final err wr p95 3.98e-03, err g abs p95 1.47e-02, polish shift p95 1.69e-03, polish converged 100/100
+[curriculum] ep     0 loss 2.547e+00 |D|^2-scale p50 3.16e-01 err wr p95 5.01e-01 err g abs p95 7.19e-01
+[curriculum] ep   800 loss 3.532e-04 |D|^2-scale p50 8.97e-05 err wr p95 1.70e-02 err g abs p95 2.00e-02
+[curriculum] ep  1600 loss 7.139e-05 |D|^2-scale p50 1.91e-05 err wr p95 6.67e-03 err g abs p95 9.32e-03
+[curriculum] ep  2400 loss 2.364e-05 |D|^2-scale p50 3.93e-06 err wr p95 4.30e-03 err g abs p95 6.42e-03
+[curriculum] ep  3200 loss 1.117e-05 |D|^2-scale p50 2.33e-06 err wr p95 3.20e-03 err g abs p95 5.20e-03
+[curriculum] ep  4000 loss 6.235e-06 |D|^2-scale p50 1.47e-06 err wr p95 2.57e-03 err g abs p95 4.48e-03
+[curriculum] ep  4800 loss 4.568e-06 |D|^2-scale p50 1.05e-06 err wr p95 2.07e-03 err g abs p95 4.00e-03
+[curriculum] ep  5600 loss 3.633e-06 |D|^2-scale p50 6.16e-07 err wr p95 1.95e-03 err g abs p95 3.65e-03
+[curriculum] ep  6400 loss 3.131e-06 |D|^2-scale p50 5.58e-07 err wr p95 1.74e-03 err g abs p95 3.43e-03
+[curriculum] ep  7200 loss 2.912e-06 |D|^2-scale p50 5.45e-07 err wr p95 1.65e-03 err g abs p95 3.31e-03
+[curriculum] ep  7999 loss 2.871e-06 |D|^2-scale p50 5.41e-07 err wr p95 1.63e-03 err g abs p95 3.29e-03
+[curriculum] LBFGS polish done
+
+[curriculum] DONE in 16.8s; final err wr p95 1.63e-03, err g abs p95 3.29e-03, polish shift p95 3.75e-03, polish converged 100/100
+[curriculum] ep     0 loss 5.628e+00 |D|^2-scale p50 6.61e-01 err wr p95 5.58e-01 err g abs p95 6.56e-01
+[curriculum] ep   800 loss 7.456e-04 |D|^2-scale p50 1.87e-04 err wr p95 1.39e-02 err g abs p95 3.01e-02
+[curriculum] ep  1600 loss 3.021e-04 |D|^2-scale p50 5.56e-05 err wr p95 1.24e-02 err g abs p95 2.00e-02
+[curriculum] ep  2400 loss 1.767e-04 |D|^2-scale p50 3.42e-05 err wr p95 1.22e-02 err g abs p95 1.67e-02
+[curriculum] ep  3200 loss 1.080e-04 |D|^2-scale p50 2.69e-05 err wr p95 1.06e-02 err g abs p95 1.47e-02
+[curriculum] ep  4000 loss 6.794e-05 |D|^2-scale p50 1.92e-05 err wr p95 9.47e-03 err g abs p95 1.33e-02
+[curriculum] ep  4800 loss 5.214e-05 |D|^2-scale p50 1.28e-05 err wr p95 8.40e-03 err g abs p95 1.22e-02
+[curriculum] ep  5600 loss 4.125e-05 |D|^2-scale p50 9.39e-06 err wr p95 7.77e-03 err g abs p95 1.13e-02
+[curriculum] ep  6400 loss 3.466e-05 |D|^2-scale p50 7.41e-06 err wr p95 7.09e-03 err g abs p95 1.07e-02
+[curriculum] ep  7200 loss 3.162e-05 |D|^2-scale p50 6.39e-06 err wr p95 6.74e-03 err g abs p95 1.03e-02
+[curriculum] ep  7999 loss 3.104e-05 |D|^2-scale p50 6.23e-06 err wr p95 6.68e-03 err g abs p95 1.03e-02
+[curriculum] LBFGS polish done
+
+[curriculum] DONE in 17.4s; final err wr p95 6.68e-03, err g abs p95 1.03e-02, polish shift p95 1.84e-03, polish converged 100/100
+[curriculum] ep     0 loss 3.717e+00 |D|^2-scale p50 8.77e-01 err wr p95 4.42e-01 err g abs p95 7.47e-01
+[curriculum] ep   800 loss 1.304e-02 |D|^2-scale p50 3.04e-04 err wr p95 7.38e-02 err g abs p95 1.62e-01
+[curriculum] ep  1600 loss 3.992e-03 |D|^2-scale p50 8.87e-05 err wr p95 4.41e-02 err g abs p95 3.19e-02
+[curriculum] ep  2400 loss 2.363e-03 |D|^2-scale p50 2.57e-05 err wr p95 2.41e-02 err g abs p95 1.63e-02
+[curriculum] ep  3200 loss 1.314e-03 |D|^2-scale p50 1.34e-05 err wr p95 1.51e-02 err g abs p95 1.27e-02
+[curriculum] ep  4000 loss 2.436e-04 |D|^2-scale p50 1.27e-05 err wr p95 8.53e-03 err g abs p95 1.31e-02
+[curriculum] ep  4800 loss 1.294e-04 |D|^2-scale p50 8.95e-06 err wr p95 4.47e-03 err g abs p95 1.43e-02
+[curriculum] ep  5600 loss 1.051e-04 |D|^2-scale p50 7.02e-06 err wr p95 4.41e-03 err g abs p95 1.47e-02
+[curriculum] ep  6400 loss 9.543e-05 |D|^2-scale p50 6.14e-06 err wr p95 4.31e-03 err g abs p95 1.47e-02
+[curriculum] ep  7200 loss 9.160e-05 |D|^2-scale p50 6.17e-06 err wr p95 4.04e-03 err g abs p95 1.47e-02
+[curriculum] ep  7999 loss 9.091e-05 |D|^2-scale p50 6.08e-06 err wr p95 3.98e-03 err g abs p95 1.47e-02
+[curriculum] LBFGS polish done
+
+[curriculum] DONE in 17.5s; final err wr p95 3.98e-03, err g abs p95 1.47e-02, polish shift p95 1.69e-03, polish converged 100/100
+[curriculum] ep     0 loss 2.547e+00 |D|^2-scale p50 3.16e-01 err wr p95 5.01e-01 err g abs p95 7.19e-01
+[curriculum] ep   800 loss 3.532e-04 |D|^2-scale p50 8.97e-05 err wr p95 1.70e-02 err g abs p95 2.00e-02
+[curriculum] ep  1600 loss 7.139e-05 |D|^2-scale p50 1.91e-05 err wr p95 6.67e-03 err g abs p95 9.32e-03
+[curriculum] ep  2400 loss 2.364e-05 |D|^2-scale p50 3.93e-06 err wr p95 4.30e-03 err g abs p95 6.42e-03
+[curriculum] ep  3200 loss 1.117e-05 |D|^2-scale p50 2.33e-06 err wr p95 3.20e-03 err g abs p95 5.20e-03
+[curriculum] ep  4000 loss 6.235e-06 |D|^2-scale p50 1.47e-06 err wr p95 2.57e-03 err g abs p95 4.48e-03
+[curriculum] ep  4800 loss 4.568e-06 |D|^2-scale p50 1.05e-06 err wr p95 2.07e-03 err g abs p95 4.00e-03
+[curriculum] ep  5600 loss 3.633e-06 |D|^2-scale p50 6.16e-07 err wr p95 1.95e-03 err g abs p95 3.65e-03
+[curriculum] ep  6400 loss 3.131e-06 |D|^2-scale p50 5.58e-07 err wr p95 1.74e-03 err g abs p95 3.43e-03
+[curriculum] ep  7200 loss 2.912e-06 |D|^2-scale p50 5.45e-07 err wr p95 1.65e-03 err g abs p95 3.31e-03
+[curriculum] ep  7999 loss 2.871e-06 |D|^2-scale p50 5.41e-07 err wr p95 1.63e-03 err g abs p95 3.29e-03
+[curriculum] LBFGS polish done
+
+[curriculum] DONE in 17.1s; final err wr p95 1.63e-03, err g abs p95 3.29e-03, polish shift p95 3.75e-03, polish converged 100/100
+[supervised] ep     0 loss 3.717e+00 |D|^2-scale p50 8.77e-01 err wr p95 4.42e-01 err g abs p95 7.47e-01
+[supervised] ep   800 loss 1.480e-02 |D|^2-scale p50 2.95e-04 err wr p95 7.67e-02 err g abs p95 1.50e-01
+[supervised] ep  1600 loss 5.450e-03 |D|^2-scale p50 6.48e-05 err wr p95 3.53e-02 err g abs p95 2.40e-02
+[supervised] ep  2400 loss 4.675e-03 |D|^2-scale p50 1.90e-05 err wr p95 2.08e-02 err g abs p95 1.25e-02
+[supervised] ep  3200 loss 4.384e-03 |D|^2-scale p50 1.47e-05 err wr p95 1.22e-02 err g abs p95 1.32e-02
+[supervised] ep  4000 loss 4.234e-03 |D|^2-scale p50 1.10e-05 err wr p95 5.85e-03 err g abs p95 1.35e-02
+[supervised] ep  4800 loss 4.145e-03 |D|^2-scale p50 8.50e-06 err wr p95 3.93e-03 err g abs p95 1.30e-02
+[supervised] ep  5600 loss 4.089e-03 |D|^2-scale p50 6.42e-06 err wr p95 3.93e-03 err g abs p95 1.23e-02
+[supervised] ep  6400 loss 4.055e-03 |D|^2-scale p50 6.07e-06 err wr p95 4.17e-03 err g abs p95 1.18e-02
+[supervised] ep  7200 loss 4.040e-03 |D|^2-scale p50 5.75e-06 err wr p95 4.13e-03 err g abs p95 1.15e-02
+[supervised] ep  7999 loss 4.037e-03 |D|^2-scale p50 5.68e-06 err wr p95 4.11e-03 err g abs p95 1.15e-02
+
+[supervised] DONE in 17.7s; final err wr p95 4.11e-03, err g abs p95 1.15e-02, polish shift p95 1.20e-02, polish converged 100/100
+[supervised] ep     0 loss 2.547e+00 |D|^2-scale p50 3.16e-01 err wr p95 5.01e-01 err g abs p95 7.19e-01
+[supervised] ep   800 loss 3.511e-04 |D|^2-scale p50 8.93e-05 err wr p95 1.58e-02 err g abs p95 1.90e-02
+[supervised] ep  1600 loss 7.197e-05 |D|^2-scale p50 1.60e-05 err wr p95 6.00e-03 err g abs p95 8.16e-03
+[supervised] ep  2400 loss 2.334e-05 |D|^2-scale p50 2.85e-06 err wr p95 3.72e-03 err g abs p95 5.42e-03
+[supervised] ep  3200 loss 1.141e-05 |D|^2-scale p50 1.19e-06 err wr p95 2.76e-03 err g abs p95 4.24e-03
+[supervised] ep  4000 loss 6.999e-06 |D|^2-scale p50 5.96e-07 err wr p95 1.96e-03 err g abs p95 3.52e-03
+[supervised] ep  4800 loss 5.071e-06 |D|^2-scale p50 5.42e-07 err wr p95 1.70e-03 err g abs p95 3.06e-03
+[supervised] ep  5600 loss 4.130e-06 |D|^2-scale p50 4.86e-07 err wr p95 1.56e-03 err g abs p95 2.75e-03
+[supervised] ep  6400 loss 3.660e-06 |D|^2-scale p50 4.22e-07 err wr p95 1.51e-03 err g abs p95 2.56e-03
+[supervised] ep  7200 loss 3.460e-06 |D|^2-scale p50 3.80e-07 err wr p95 1.44e-03 err g abs p95 2.47e-03
+[supervised] ep  7999 loss 3.424e-06 |D|^2-scale p50 3.75e-07 err wr p95 1.43e-03 err g abs p95 2.45e-03
+
+[supervised] DONE in 17.1s; final err wr p95 1.43e-03, err g abs p95 2.45e-03, polish shift p95 2.97e-03, polish converged 100/100
+[setup] d_med = 2.305e+00
+[physics] ep     0 loss 7.227e-01
+[physics] ep   250 loss 2.034e-04
+[physics] ep   500 loss 4.488e-05
+[physics] ep   750 loss 1.729e-05
+[physics] ep  1000 loss 9.930e-06
+[physics] ep  1250 loss 7.194e-06
+[physics] ep  1500 loss 5.912e-06
+[physics] ep  1750 loss 5.219e-06
+[physics] ep  2000 loss 4.860e-06
+[physics] ep  2250 loss 4.716e-06
+[physics] ep  2499 loss 4.693e-06
+[physics] DONE 945.3s: err wr p95 2.68e-02, err g abs p95 5.00e-02, resid p50 3.72e-02, polish p95 5.76e-02 (64/64)
+[setup] d_med = 2.305e+00
+[supervised] ep     0 loss 3.291e-02
+[supervised] ep   250 loss 8.520e-06
+[supervised] ep   500 loss 2.523e-06
+[supervised] ep   750 loss 1.017e-06
+[supervised] ep  1000 loss 5.107e-07
+[supervised] ep  1250 loss 3.429e-07
+[supervised] ep  1500 loss 2.702e-07
+[supervised] ep  1750 loss 2.347e-07
+[supervised] ep  2000 loss 2.178e-07
+[supervised] ep  2250 loss 2.113e-07
+[supervised] ep  2499 loss 2.103e-07
+[supervised] DONE 17.6s: err wr p95 4.37e-02, err g abs p95 7.23e-02, resid p50 5.40e-02, polish p95 7.61e-02 (64/64)
+[setup] d_med = 2.305e+00
+[curriculum] ep     0 loss 7.556e-01
+[curriculum] ep   250 loss 2.394e-04
+[curriculum] ep   500 loss 4.284e-05
+[curriculum] ep   750 loss 1.651e-05
+[curriculum] ep  1000 loss 9.213e-06
+[curriculum] ep  1250 loss 6.061e-06
+[curriculum] ep  1500 loss 5.242e-06
+[curriculum] ep  1750 loss 4.757e-06
+[curriculum] ep  2000 loss 4.495e-06
+[curriculum] ep  2250 loss 4.388e-06
+[curriculum] ep  2499 loss 4.371e-06
+[curriculum] DONE 951.6s: err wr p95 2.85e-02, err g abs p95 4.89e-02, resid p50 3.43e-02, polish p95 5.39e-02 (64/64)
+[setup] d_med = 2.305e+00
+[physics] ep     0 loss 5.796e-01
+[physics] ep   250 loss 2.278e-04
+[physics] ep   500 loss 6.214e-05
+[physics] ep   750 loss 2.652e-05
+[physics] ep  1000 loss 1.462e-05
+[physics] ep  1250 loss 9.946e-06
+[physics] ep  1500 loss 7.891e-06
+[physics] ep  1750 loss 6.887e-06
+[physics] ep  2000 loss 6.403e-06
+[physics] ep  2250 loss 6.218e-06
+[physics] ep  2499 loss 6.188e-06
+[physics] DONE 951.2s: err wr p95 3.86e-02, err g abs p95 4.52e-02, resid p50 3.65e-02, polish p95 6.22e-02 (64/64)
+[setup] d_med = 2.305e+00
+[supervised] ep     0 loss 2.990e-02
+[supervised] ep   250 loss 9.805e-06
+[supervised] ep   500 loss 3.062e-06
+[supervised] ep   750 loss 1.235e-06
+[supervised] ep  1000 loss 6.407e-07
+[supervised] ep  1250 loss 4.256e-07
+[supervised] ep  1500 loss 3.351e-07
+[supervised] ep  1750 loss 2.936e-07
+[supervised] ep  2000 loss 2.745e-07
+[supervised] ep  2250 loss 2.674e-07
+[supervised] ep  2499 loss 2.662e-07
+[supervised] DONE 17.4s: err wr p95 3.50e-02, err g abs p95 5.99e-02, resid p50 4.59e-02, polish p95 8.92e-02 (64/64)
+[setup] d_med = 2.305e+00
+[curriculum] ep     0 loss 6.095e-01
+[curriculum] ep   250 loss 2.699e-04
+[curriculum] ep   500 loss 5.352e-05
+[curriculum] ep   750 loss 1.997e-05
+[curriculum] ep  1000 loss 1.120e-05
+[curriculum] ep  1250 loss 7.441e-06
+[curriculum] ep  1500 loss 6.548e-06
+[curriculum] ep  1750 loss 6.048e-06
+[curriculum] ep  2000 loss 5.787e-06
+[curriculum] ep  2250 loss 5.682e-06
+[curriculum] ep  2499 loss 5.665e-06
+[curriculum] DONE 948.3s: err wr p95 4.19e-02, err g abs p95 4.77e-02, resid p50 3.67e-02, polish p95 7.25e-02 (64/64)
+[setup] d_med = {'whistler': '6.83e+02', 'Rmode': '1.27e+00', 'Lmode': '1.27e+00'}
+[setup] w_bal = {'whistler': '1.35e-03', 'Rmode': '3.54e+00', 'Lmode': '2.84e+00'}
+[physics_anchor] ep    0 loss 1.963e+01
+[physics_anchor] ep  312 loss 4.594e-04
+[physics_anchor] ep  624 loss 9.199e-05
+[physics_anchor] ep  936 loss 2.180e-05
+[physics_anchor] ep 1248 loss 9.157e-06
+[physics_anchor] ep 1560 loss 6.547e-06
+[physics_anchor] ep 1872 loss 5.716e-06
+[physics_anchor] ep 2184 loss 5.427e-06
+[physics_anchor] ep 2496 loss 5.381e-06
+[physics_anchor] ep 2499 loss 5.381e-06
+[physics_anchor] LBFGS done
+[physics_anchor] grad ratio |dLg|/|dLwr| = 558.489
+[physics_anchor] whistler : err wr p95 1.10e-01, err g asinh p95 1.38e+00, polish p95 8.86e-03 (10/10)
+[physics_anchor] Rmode    : err wr p95 1.48e-02, err g asinh p95 1.99e-01, polish p95 3.80e-02 (10/10)
+[physics_anchor] Lmode    : err wr p95 1.50e-02, err g asinh p95 2.36e-01, polish p95 3.86e-02 (10/10)
+[physics_anchor] DONE 25.3s
+[setup] d_med = {'whistler': '6.83e+02', 'Rmode': '1.27e+00', 'Lmode': '1.27e+00'}
+[setup] w_bal = {'whistler': '1.35e-03', 'Rmode': '3.54e+00', 'Lmode': '2.84e+00'}
+[curriculum] ep    0 loss 2.055e+01
+[curriculum] ep  312 loss 3.207e-01
+[curriculum] ep  624 loss 1.238e-01
+[curriculum] ep  936 loss 2.707e-02
+[curriculum] ep 1248 loss 2.182e-05
+[curriculum] ep 1560 loss 6.232e-06
+[curriculum] ep 1872 loss 5.169e-06
+[curriculum] ep 2184 loss 4.828e-06
+[curriculum] ep 2496 loss 4.774e-06
+[curriculum] ep 2499 loss 4.774e-06
+[curriculum] LBFGS done
+[curriculum] grad ratio |dLg|/|dLwr| = 45.938
+[curriculum] whistler : err wr p95 3.91e-02, err g asinh p95 5.69e-02, polish p95 6.59e-03 (10/10)
+[curriculum] Rmode    : err wr p95 1.91e-02, err g asinh p95 9.15e-02, polish p95 4.28e-02 (10/10)
+[curriculum] Lmode    : err wr p95 2.05e-02, err g asinh p95 5.82e-02, polish p95 4.29e-02 (10/10)
+[curriculum] DONE 26.3s
+[setup] d_med = {'whistler': '6.83e+02', 'Rmode': '1.27e+00', 'Lmode': '1.27e+00'}
+[setup] w_bal = {'whistler': '1.35e-03', 'Rmode': '3.54e+00', 'Lmode': '2.84e+00'}
+[supervised] ep    0 loss 1.919e+01
+[supervised] ep  312 loss 3.399e-01
+[supervised] ep  624 loss 9.708e-01
+[supervised] ep  936 loss 1.269e-01
+[supervised] ep 1248 loss 1.229e-02
+[supervised] ep 1560 loss 5.487e-03
+[supervised] ep 1872 loss 1.798e-02
+[supervised] ep 2184 loss 1.969e-04
+[supervised] ep 2496 loss 1.255e-04
+[supervised] ep 2499 loss 1.255e-04
+[supervised] LBFGS done
+[supervised] grad ratio |dLg|/|dLwr| = 2.109
+[supervised] whistler : err wr p95 3.63e-02, err g asinh p95 7.49e-03, polish p95 4.86e-03 (10/10)
+[supervised] Rmode    : err wr p95 1.39e-02, err g asinh p95 5.24e-02, polish p95 2.04e-02 (10/10)
+[supervised] Lmode    : err wr p95 1.89e-02, err g asinh p95 1.13e-02, polish p95 2.45e-02 (10/10)
+[supervised] DONE 9.3s
+[setup] d_med = {'whistler': '6.83e+02', 'Rmode': '1.27e+00', 'Lmode': '1.27e+00'}
+[setup] w_bal = {'whistler': '1.32e-03', 'Rmode': '3.42e+00', 'Lmode': '3.16e+00'}
+[physics_anchor] ep    0 loss 2.207e+01
+[physics_anchor] ep  312 loss 1.012e-03
+[physics_anchor] ep  624 loss 1.668e-04
+[physics_anchor] ep  936 loss 2.286e-05
+[physics_anchor] ep 1248 loss 7.341e-06
+[physics_anchor] ep 1560 loss 5.357e-06
+[physics_anchor] ep 1872 loss 4.824e-06
+[physics_anchor] ep 2184 loss 4.639e-06
+[physics_anchor] ep 2496 loss 4.609e-06
+[physics_anchor] ep 2499 loss 4.609e-06
+[physics_anchor] LBFGS done
+[physics_anchor] grad ratio |dLg|/|dLwr| = 997.147
+[physics_anchor] whistler : err wr p95 1.09e-01, err g asinh p95 2.91e+00, polish p95 9.73e-03 (10/10)
+[physics_anchor] Rmode    : err wr p95 1.51e-02, err g asinh p95 1.10e-01, polish p95 4.36e-02 (10/10)
+[physics_anchor] Lmode    : err wr p95 1.60e-02, err g asinh p95 2.08e-01, polish p95 4.53e-02 (10/10)
+[physics_anchor] DONE 25.4s
+[setup] d_med = {'whistler': '6.83e+02', 'Rmode': '1.27e+00', 'Lmode': '1.27e+00'}
+[setup] w_bal = {'whistler': '1.32e-03', 'Rmode': '3.42e+00', 'Lmode': '3.16e+00'}
+[curriculum] ep    0 loss 2.299e+01
+[curriculum] ep  312 loss 5.365e-01
+[curriculum] ep  624 loss 4.559e-01
+[curriculum] ep  936 loss 6.573e-03
+[curriculum] ep 1248 loss 7.896e-06
+[curriculum] ep 1560 loss 5.852e-06
+[curriculum] ep 1872 loss 5.363e-06
+[curriculum] ep 2184 loss 5.171e-06
+[curriculum] ep 2496 loss 5.139e-06
+[curriculum] ep 2499 loss 5.139e-06
+[curriculum] LBFGS done
+[curriculum] grad ratio |dLg|/|dLwr| = 227.280
+[curriculum] whistler : err wr p95 2.30e-02, err g asinh p95 5.91e-02, polish p95 6.13e-03 (10/10)
+[curriculum] Rmode    : err wr p95 1.78e-02, err g asinh p95 6.43e-02, polish p95 4.02e-02 (10/10)
+[curriculum] Lmode    : err wr p95 2.09e-02, err g asinh p95 4.36e-02, polish p95 4.31e-02 (10/10)
+[curriculum] DONE 26.7s
+[setup] d_med = {'whistler': '6.83e+02', 'Rmode': '1.27e+00', 'Lmode': '1.27e+00'}
+[setup] w_bal = {'whistler': '1.32e-03', 'Rmode': '3.42e+00', 'Lmode': '3.16e+00'}
+[supervised] ep    0 loss 2.150e+01
+[supervised] ep  312 loss 4.974e-01
+[supervised] ep  624 loss 5.007e-01
+[supervised] ep  936 loss 1.963e-02
+[supervised] ep 1248 loss 1.909e-02
+[supervised] ep 1560 loss 1.057e-02
+[supervised] ep 1872 loss 2.669e-03
+[supervised] ep 2184 loss 2.358e-04
+[supervised] ep 2496 loss 1.819e-04
+[supervised] ep 2499 loss 1.819e-04
+[supervised] LBFGS done
+[supervised] grad ratio |dLg|/|dLwr| = 2.054
+[supervised] whistler : err wr p95 2.46e-02, err g asinh p95 4.40e-03, polish p95 5.94e-03 (10/10)
+[supervised] Rmode    : err wr p95 1.76e-02, err g asinh p95 2.37e-02, polish p95 4.36e-02 (10/10)
+[supervised] Lmode    : err wr p95 2.11e-02, err g asinh p95 2.04e-02, polish p95 4.28e-02 (10/10)
+[supervised] DONE 9.8s
+  labels (wr, g) in w_pe units: [('0.2994', '1.11e-26'), ('0.3074', '-2.82e-11'), ('0.3132', '-3.80e-06'), ('0.3169', '-2.78e-04'), ('0.3190', '-1.46e-03'), ('0.3203', '-3.56e-03'), ('0.3210', '-6.46e-03'), ('0.3214', '-1.02e-02'), ('0.3215', '-1.48e-02'), ('0.3214', '-2.04e-02'), ('0.3211', '-2.72e-02'), ('0.3206', '-3.53e-02'), ('0.3200', '-4.52e-02'), ('0.3193', '-5.70e-02'), ('0.3185', '-7.12e-02'), ('0.3177', '-8.82e-02'), ('0.3168', '-1.09e-01'), ('0.3160', '-1.33e-01'), ('0.3153', '-1.61e-01'), ('0.3146', '-1.96e-01'), ('0.3141', '-2.36e-01'), ('0.3138', '-2.84e-01'), ('0.3136', '-3.40e-01'), ('0.3136', '-4.07e-01')]
+[setup] d_med = 3.347e+05
+[supervised] ep    0 loss 9.015e+00
+[supervised] ep  312 loss 1.131e+00
+[supervised] ep  624 loss 3.405e-01
+[supervised] ep  936 loss 3.594e-01
+[supervised] ep 1248 loss 2.418e-01
+[supervised] ep 1560 loss 1.607e-01
+[supervised] ep 1872 loss 1.129e-01
+[supervised] ep 2184 loss 9.462e-02
+[supervised] ep 2496 loss 9.309e-02
+[supervised] ep 2499 loss 9.309e-02
+[supervised] DONE 8.3s: err wr p95 2.21e-02, err g asinh p95 3.91e+00 (abs 1.57e-01), polish p95 3.33e+01 (14/14)
+  labels (wr, g) in w_pe units: [('0.2994', '1.11e-26'), ('0.3074', '-2.82e-11'), ('0.3132', '-3.80e-06'), ('0.3169', '-2.78e-04'), ('0.3190', '-1.46e-03'), ('0.3203', '-3.56e-03'), ('0.3210', '-6.46e-03'), ('0.3214', '-1.02e-02'), ('0.3215', '-1.48e-02'), ('0.3214', '-2.04e-02'), ('0.3211', '-2.72e-02'), ('0.3206', '-3.53e-02'), ('0.3200', '-4.52e-02'), ('0.3193', '-5.70e-02'), ('0.3185', '-7.12e-02'), ('0.3177', '-8.82e-02'), ('0.3168', '-1.09e-01'), ('0.3160', '-1.33e-01'), ('0.3153', '-1.61e-01'), ('0.3146', '-1.96e-01'), ('0.3141', '-2.36e-01'), ('0.3138', '-2.84e-01'), ('0.3136', '-3.40e-01'), ('0.3136', '-4.07e-01')]
+[setup] d_med = 3.347e+05
+[physics_anchor] ep    0 loss 9.768e+00
+[physics_anchor] ep  312 loss 7.240e-03
+[physics_anchor] ep  624 loss 5.671e-03
+[physics_anchor] ep  936 loss 4.954e-03
+[physics_anchor] ep 1248 loss 4.712e-03
+[physics_anchor] ep 1560 loss 4.618e-03
+[physics_anchor] ep 1872 loss 4.578e-03
+[physics_anchor] ep 2184 loss 4.563e-03
+[physics_anchor] ep 2496 loss 4.560e-03
+[physics_anchor] ep 2499 loss 4.560e-03
+[physics_anchor] DONE 13.6s: err wr p95 1.24e-01, err g asinh p95 1.01e+01 (abs 2.14e-01), polish p95 8.04e+01 (14/14)
+  labels (wr, g) in w_pe units: [('0.2994', '1.11e-26'), ('0.3074', '-2.82e-11'), ('0.3132', '-3.80e-06'), ('0.3169', '-2.78e-04'), ('0.3190', '-1.46e-03'), ('0.3203', '-3.56e-03'), ('0.3210', '-6.46e-03'), ('0.3214', '-1.02e-02'), ('0.3215', '-1.48e-02'), ('0.3214', '-2.04e-02'), ('0.3211', '-2.72e-02'), ('0.3206', '-3.53e-02'), ('0.3200', '-4.52e-02'), ('0.3193', '-5.70e-02'), ('0.3185', '-7.12e-02'), ('0.3177', '-8.82e-02'), ('0.3168', '-1.09e-01'), ('0.3160', '-1.33e-01'), ('0.3153', '-1.61e-01'), ('0.3146', '-1.96e-01'), ('0.3141', '-2.36e-01'), ('0.3138', '-2.84e-01'), ('0.3136', '-3.40e-01'), ('0.3136', '-4.07e-01')]
+[setup] d_med = 3.347e+05
+[curriculum] ep    0 loss 9.769e+00
+[curriculum] ep  312 loss 4.396e-01
+[curriculum] ep  624 loss 2.669e-01
+[curriculum] ep  936 loss 1.002e-01
+[curriculum] ep 1248 loss 5.142e-03
+[curriculum] ep 1560 loss 4.814e-03
+[curriculum] ep 1872 loss 4.770e-03
+[curriculum] ep 2184 loss 4.754e-03
+[curriculum] ep 2496 loss 4.751e-03
+[curriculum] ep 2499 loss 4.751e-03
+[curriculum] DONE 16.2s: err wr p95 1.04e-01, err g asinh p95 1.06e+01 (abs 2.35e-01), polish p95 8.04e+01 (14/14)
+  labels (wr, g) in w_pe units: [('0.2994', '1.11e-26'), ('0.3074', '-2.82e-11'), ('0.3132', '-3.80e-06'), ('0.3169', '-2.78e-04'), ('0.3190', '-1.46e-03'), ('0.3203', '-3.56e-03'), ('0.3210', '-6.46e-03'), ('0.3214', '-1.02e-02'), ('0.3215', '-1.48e-02'), ('0.3214', '-2.04e-02'), ('0.3211', '-2.72e-02'), ('0.3206', '-3.53e-02'), ('0.3200', '-4.52e-02'), ('0.3193', '-5.70e-02'), ('0.3185', '-7.12e-02'), ('0.3177', '-8.82e-02'), ('0.3168', '-1.09e-01'), ('0.3160', '-1.33e-01'), ('0.3153', '-1.61e-01'), ('0.3146', '-1.96e-01'), ('0.3141', '-2.36e-01'), ('0.3138', '-2.84e-01'), ('0.3136', '-3.40e-01'), ('0.3136', '-4.07e-01')]
+[setup] d_med = 3.347e+05
+[supervised] ep    0 loss 6.386e+00
+[supervised] ep  312 loss 5.154e-01
+[supervised] ep  624 loss 4.081e-01
+[supervised] ep  936 loss 2.075e-01
+[supervised] ep 1248 loss 1.485e-01
+[supervised] ep 1560 loss 1.133e-01
+[supervised] ep 1872 loss 1.167e-01
+[supervised] ep 2184 loss 1.024e-01
+[supervised] ep 2496 loss 9.982e-02
+[supervised] ep 2499 loss 9.982e-02
+[supervised] DONE 7.7s: err wr p95 2.15e-02, err g asinh p95 4.59e+00 (abs 1.57e-01), polish p95 3.33e+01 (14/14)
+  labels (wr, g) in w_pe units: [('0.2994', '1.11e-26'), ('0.3074', '-2.82e-11'), ('0.3132', '-3.80e-06'), ('0.3169', '-2.78e-04'), ('0.3190', '-1.46e-03'), ('0.3203', '-3.56e-03'), ('0.3210', '-6.46e-03'), ('0.3214', '-1.02e-02'), ('0.3215', '-1.48e-02'), ('0.3214', '-2.04e-02'), ('0.3211', '-2.72e-02'), ('0.3206', '-3.53e-02'), ('0.3200', '-4.52e-02'), ('0.3193', '-5.70e-02'), ('0.3185', '-7.12e-02'), ('0.3177', '-8.82e-02'), ('0.3168', '-1.09e-01'), ('0.3160', '-1.33e-01'), ('0.3153', '-1.61e-01'), ('0.3146', '-1.96e-01'), ('0.3141', '-2.36e-01'), ('0.3138', '-2.84e-01'), ('0.3136', '-3.40e-01'), ('0.3136', '-4.07e-01')]
+[setup] d_med = 3.347e+05
+[physics_anchor] ep    0 loss 7.637e+00
+[physics_anchor] ep  312 loss 8.175e-03
+[physics_anchor] ep  624 loss 6.691e-03
+[physics_anchor] ep  936 loss 5.687e-03
+[physics_anchor] ep 1248 loss 5.237e-03
+[physics_anchor] ep 1560 loss 4.990e-03
+[physics_anchor] ep 1872 loss 4.860e-03
+[physics_anchor] ep 2184 loss 4.810e-03
+[physics_anchor] ep 2496 loss 4.802e-03
+[physics_anchor] ep 2499 loss 4.802e-03
+[physics_anchor] DONE 13.9s: err wr p95 1.28e-01, err g asinh p95 1.02e+01 (abs 2.14e-01), polish p95 8.04e+01 (14/14)
+  labels (wr, g) in w_pe units: [('0.2994', '1.11e-26'), ('0.3074', '-2.82e-11'), ('0.3132', '-3.80e-06'), ('0.3169', '-2.78e-04'), ('0.3190', '-1.46e-03'), ('0.3203', '-3.56e-03'), ('0.3210', '-6.46e-03'), ('0.3214', '-1.02e-02'), ('0.3215', '-1.48e-02'), ('0.3214', '-2.04e-02'), ('0.3211', '-2.72e-02'), ('0.3206', '-3.53e-02'), ('0.3200', '-4.52e-02'), ('0.3193', '-5.70e-02'), ('0.3185', '-7.12e-02'), ('0.3177', '-8.82e-02'), ('0.3168', '-1.09e-01'), ('0.3160', '-1.33e-01'), ('0.3153', '-1.61e-01'), ('0.3146', '-1.96e-01'), ('0.3141', '-2.36e-01'), ('0.3138', '-2.84e-01'), ('0.3136', '-3.40e-01'), ('0.3136', '-4.07e-01')]
+[setup] d_med = 3.347e+05
+[curriculum] ep    0 loss 7.638e+00
+[curriculum] ep  312 loss 4.256e-01
+[curriculum] ep  624 loss 2.006e-01
+[curriculum] ep  936 loss 5.784e-02
+[curriculum] ep 1248 loss 5.174e-03
+[curriculum] ep 1560 loss 4.826e-03
+[curriculum] ep 1872 loss 4.775e-03
+[curriculum] ep 2184 loss 4.755e-03
+[curriculum] ep 2496 loss 4.752e-03
+[curriculum] ep 2499 loss 4.752e-03
+[curriculum] DONE 17.2s: err wr p95 1.27e-01, err g asinh p95 1.06e+01 (abs 2.37e-01), polish p95 8.04e+01 (14/14)

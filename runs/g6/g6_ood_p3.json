@@ -1,0 +1,18 @@
+{
+  "setting": "P3 whistler, OOD kc in (3.0, 6.0]",
+  "t_train_s": 24.17695079999976,
+  "err_p95_in": 0.12947437375110107,
+  "err_p95_ood": 0.03139632921610636,
+  "err_p50_ood": 0.02879042468413682,
+  "n_ood": 30,
+  "n_bad_10x": 0,
+  "n_flagged_ood": 30,
+  "detector_threshold": 0.00011296478260351087,
+  "fpr_in": 0.06,
+  "recall_ood": 0.0,
+  "n_truth_above_head_bound": 11,
+  "truth_ood_lo_hi": [
+    0.3007562268531585,
+    0.3197568747959964
+  ]
+}
